@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter For You 💌</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Soft floating background petals & sparkles -->
+  <div class="ambient-layer" id="ambientLayer" aria-hidden="true"></div>
+
+  <!-- Main Stage -->
+  <main class="stage" id="stage">
+    <!-- Subtle top pill header & heading -->
+    <header class="page-header">
+      <span class="header-pill">♡ Two little letters for you</span>
+      <h1 class="page-heading">From your Yash / Ash ♡</h1>
+    </header>
+
+    <section class="letters-layout" aria-label="Two letters">
+      <!-- LEFT / CENTER: Cute character holding Letter #1 -->
+      <div class="character-zone">
+        <!-- Cute speech bubble telling the user to open the letter -->
+        <div class="speech-bubble" id="speechBubble" role="button" tabindex="0" aria-label="Open the apology letter">
+          <p class="speech-title">Hey... I have something for you 🥺</p>
+          <p class="speech-sub">Please tap to open my letter 💌</p>
+          <span class="speech-tail" aria-hidden="true"></span>
+        </div>
+
+        <!-- Cute Animated SVG Character holding the Sorry envelope -->
+        <div class="character-wrap" id="characterWrap">
+          <div class="character-shadow" aria-hidden="true"></div>
+
+          <svg class="cute-character" viewBox="0 0 320 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cute bunny character holding a sealed apology letter">
+            <defs>
+              <radialGradient id="furGrad" cx="45%" cy="32%" r="72%">
+                <stop offset="0%" stop-color="#fffefd" />
+                <stop offset="72%" stop-color="#fff3f0" />
+                <stop offset="100%" stop-color="#f7dfd9" />
+              </radialGradient>
+              <linearGradient id="innerEarGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffd1e3" />
+                <stop offset="100%" stop-color="#ff9ec2" />
+              </linearGradient>
+              <radialGradient id="cheekGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ff9fc2" stop-opacity="0.72" />
+                <stop offset="100%" stop-color="#ff9fc2" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="envBody" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fffaf5" />
+                <stop offset="100%" stop-color="#ffe7ef" />
+              </linearGradient>
+              <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffeef4" />
+                <stop offset="100%" stop-color="#ffd2e2" />
+              </linearGradient>
+              <radialGradient id="sealGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ffc2dc" />
+                <stop offset="55%" stop-color="#ff7eb6" />
+                <stop offset="100%" stop-color="#e94f94" />
+              </radialGradient>
+              <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="4" result="blur" />
+                <feMerge>
+                  <feMergeNode in="blur" />
+                  <feMergeNode in="SourceGraphic" />
+                </feMerge>
+              </filter>
+            </defs>
+
+            <!-- Ears -->
+            <g class="ear ear-left">
+              <ellipse cx="112" cy="76" rx="28" ry="62" transform="rotate(-12 112 76)" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+              <ellipse cx="113" cy="80" rx="14" ry="42" transform="rotate(-12 113 80)" fill="url(#innerEarGrad)" />
+            </g>
+            <g class="ear ear-right">
+              <ellipse cx="208" cy="78" rx="28" ry="60" transform="rotate(14 208 78)" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+              <ellipse cx="206" cy="82" rx="14" ry="40" transform="rotate(14 206 82)" fill="url(#innerEarGrad)" />
+            </g>
+
+            <!-- Little feet -->
+            <ellipse cx="122" cy="302" rx="24" ry="15" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+            <ellipse cx="198" cy="302" rx="24" ry="15" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+            <ellipse cx="122" cy="305" rx="12" ry="6" fill="#ffd6e5" opacity="0.7" />
+            <ellipse cx="198" cy="305" rx="12" ry="6" fill="#ffd6e5" opacity="0.7" />
+
+            <!-- Chubby body -->
+            <ellipse cx="160" cy="252" rx="74" ry="56" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+
+            <!-- Round head -->
+            <ellipse cx="160" cy="158" rx="84" ry="72" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.5" />
+
+            <!-- Little hair tuft -->
+            <path d="M148 92 Q158 76 168 91 Q175 80 180 94" fill="none" stroke="#ead0cb" stroke-width="3" stroke-linecap="round" />
+
+            <!-- Cute scarf / tiny bow tie accent -->
+            <ellipse cx="160" cy="222" rx="44" ry="9" fill="#ffc2db" opacity="0.85" />
+
+            <!-- Rosy cheeks -->
+            <ellipse cx="110" cy="176" rx="22" ry="14" fill="url(#cheekGrad)" />
+            <ellipse cx="210" cy="176" rx="22" ry="14" fill="url(#cheekGrad)" />
+
+            <!-- Cute Blinking Eyes -->
+            <g class="eyes">
+              <!-- Left eye -->
+              <g class="eye eye-left">
+                <ellipse cx="126" cy="158" rx="10.5" ry="12.5" fill="#463139" />
+                <circle cx="129.5" cy="153.5" r="4" fill="#ffffff" />
+                <circle cx="122.5" cy="162" r="2" fill="#ffffff" opacity="0.85" />
+              </g>
+              <!-- Right eye -->
+              <g class="eye eye-right">
+                <ellipse cx="194" cy="158" rx="10.5" ry="12.5" fill="#463139" />
+                <circle cx="197.5" cy="153.5" r="4" fill="#ffffff" />
+                <circle cx="190.5" cy="162" r="2" fill="#ffffff" opacity="0.85" />
+              </g>
+            </g>
+
+            <!-- Soft worried-cute brows -->
+            <path d="M116 139 Q126 134 134 140" fill="none" stroke="#b9949a" stroke-width="2.6" stroke-linecap="round" />
+            <path d="M204 139 Q194 134 186 140" fill="none" stroke="#b9949a" stroke-width="2.6" stroke-linecap="round" />
+
+            <!-- Cute nose & sweet hopeful mouth -->
+            <path d="M154 170 Q160 175 166 170 Q160 165 154 170 Z" fill="#f28fb4" />
+            <path d="M150 179 Q155 186 160 180 Q165 186 170 179" fill="none" stroke="#6c4d57" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+            <!-- Tiny floating sparkle hearts around ears -->
+            <g class="tiny-sparkle" filter="url(#softGlow)">
+              <path d="M62 118 c-5 -7 -15 -2 -10 7 l10 10 l10 -10 c5 -9 -5 -14 -10 -7 z" fill="#ff9cc6" opacity="0.9" />
+            </g>
+            <g class="tiny-sparkle delay-1">
+              <path d="M262 106 c-3.5 -5 -10.5 -1.5 -7 5 l7 7 l7 -7 c3.5 -6.5 -3.5 -10 -7 -5 z" fill="#ffb8d6" opacity="0.85" />
+            </g>
+
+            <!-- Clickable Held Letter #1 inside character's paws -->
+            <g class="held-letter-btn" id="openLetterBtn" role="button" tabindex="0" aria-label="Open the first letter with sorry message">
+              <!-- Soft aura behind envelope -->
+              <rect x="86" y="206" width="148" height="92" rx="14" fill="#ffb3d3" opacity="0.35" filter="url(#softGlow)" />
+              <!-- Envelope base -->
+              <rect x="92" y="210" width="136" height="84" rx="10" fill="url(#envBody)" stroke="#f0b6cb" stroke-width="2.8" />
+              <!-- Bottom fold lines -->
+              <path d="M94 290 L160 245 L226 290" fill="none" stroke="#f0b6cb" stroke-width="2" opacity="0.7" />
+              <!-- Envelope top flap -->
+              <path class="env-flap" d="M93 214 L160 262 L227 214" fill="url(#envFlap)" stroke="#f0b6cb" stroke-width="2.4" stroke-linejoin="round" />
+              <!-- Wax Heart Seal -->
+              <g class="wax-seal">
+                <circle cx="160" cy="256" r="16" fill="url(#sealGrad)" />
+                <path d="M160 263.5 l-7.2 -6.8 c-3.4 -3.4 -1.6 -9.1 3.1 -9.5 c1.9 -0.2 3.3 0.9 4.1 2.2 c0.8 -1.3 2.2 -2.4 4.1 -2.2 c4.7 0.4 6.5 6.1 3.1 9.5 z" fill="#fff7fb" />
+              </g>
+              <!-- Little shimmer text hint on envelope -->
+              <text x="160" y="284" text-anchor="middle" font-family="Quicksand, sans-serif" font-size="10.5" font-weight="700" fill="#c76e92" letter-spacing="0.8">OPEN ME ♡</text>
+            </g>
+
+            <!-- Cute Paws hugging the sides of the letter -->
+            <ellipse cx="94" cy="254" rx="20" ry="15" transform="rotate(-14 94 254)" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.4" />
+            <ellipse cx="226" cy="254" rx="20" ry="15" transform="rotate(14 226 254)" fill="url(#furGrad)" stroke="#ead0cb" stroke-width="2.4" />
+          </svg>
+        </div>
+
+        <button class="open-cta" id="openLetterCta" type="button">
+          Open Letter 💌
+        </button>
+      </div>
+
+      <!-- RIGHT SIDE: Second mysterious glowing letter leading to the 3D heart page -->
+      <aside class="second-letter-zone" aria-label="Second secret letter">
+        <div class="side-connector" aria-hidden="true">
+          <span class="connector-dot"></span>
+          <span class="connector-line"></span>
+          <span class="connector-dot"></span>
+        </div>
+
+        <button class="second-envelope-card" id="secondLetterBtn" type="button" aria-label="Open the second letter to visit the glowing 3D heart page">
+          <span class="secret-badge">✨ Second Letter</span>
+
+          <div class="dark-envelope-wrap" aria-hidden="true">
+            <div class="dark-envelope-glow"></div>
+            <svg class="dark-envelope" viewBox="0 0 220 146" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="darkEnvGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#1e0d18" />
+                  <stop offset="100%" stop-color="#0b0308" />
+                </linearGradient>
+                <linearGradient id="darkFlapGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#2a1122" />
+                  <stop offset="100%" stop-color="#160711" />
+                </linearGradient>
+                <radialGradient id="pinkGlowSeal" cx="35%" cy="30%" r="70%">
+                  <stop offset="0%" stop-color="#ffe6f2" />
+                  <stop offset="45%" stop-color="#ff99cc" />
+                  <stop offset="100%" stop-color="#ff5ca8" />
+                </radialGradient>
+              </defs>
+
+              <rect x="8" y="10" width="204" height="126" rx="14" fill="url(#darkEnvGrad)" stroke="#ff99cc" stroke-width="2.5" />
+              <path d="M12 132 L110 72 L208 132" fill="none" stroke="#ff99cc" stroke-opacity="0.4" stroke-width="1.8" />
+              <path d="M10 16 L110 88 L210 16" fill="url(#darkFlapGrad)" stroke="#ff99cc" stroke-width="2" stroke-linejoin="round" />
+
+              <!-- Glowing baby pink heart seal -->
+              <circle cx="110" cy="82" r="20" fill="#ff8cc4" opacity="0.32" />
+              <circle cx="110" cy="82" r="15" fill="url(#pinkGlowSeal)" />
+              <path d="M110 89 l-6.6 -6.2 c-3.2 -3.1 -1.5 -8.4 2.8 -8.8 c1.7 -0.1 3.1 0.8 3.8 2 c0.7 -1.2 2.1 -2.1 3.8 -2 c4.3 0.4 6 5.7 2.8 8.8 z" fill="#200514" />
+
+              <!-- Mini drifting star letters -->
+              <text x="42" y="42" fill="#ffc2e0" font-family="Quicksand, sans-serif" font-size="11" opacity="0.8">S</text>
+              <text x="176" y="46" fill="#ff99cc" font-family="Quicksand, sans-serif" font-size="12" opacity="0.9">♡</text>
+              <text x="34" y="114" fill="#ffb3d9" font-family="Quicksand, sans-serif" font-size="10" opacity="0.7">L</text>
+              <text x="180" y="112" fill="#ffc2e0" font-family="Quicksand, sans-serif" font-size="11" opacity="0.75">O</text>
+            </svg>
+          </div>
+
+          <h2 class="second-title">Something magical waits inside</h2>
+          <p class="second-desc">
+            Step into a glowing night where falling letters gather into a spinning heart just for you.
+          </p>
+          <span class="second-action">Open Second Letter →</span>
+        </button>
+      </aside>
+    </section>
+  </main>
+
+  <!-- Opened Apology Letter Modal / Full Overlay -->
+  <div class="letter-overlay" id="letterOverlay" aria-hidden="true">
+    <div class="letter-backdrop" id="letterBackdrop"></div>
+
+    <article class="letter-card" role="dialog" aria-modal="true" aria-labelledby="letterHeading">
+      <div class="letter-stamp" aria-hidden="true">♡</div>
+
+      <p class="letter-date">Written with all my heart</p>
+      <h1 class="letter-heading" id="letterHeading">Sorry</h1>
+
+      <div class="letter-divider" aria-hidden="true">
+        <span></span><i>♥</i><span></span>
+      </div>
+
+      <div class="letter-body">
+        <p>Hey you,</p>
+        <p>
+          I am truly, deeply <strong>sorry</strong> for hurting you and making you feel upset.
+          You mean so much more to me than words on a little page could ever fully show,
+          and seeing you sad is the very last thing I ever want.
+        </p>
+        <p>
+          I promise to listen better, care more gently, and cherish every moment we share.
+          Whenever you're ready, I'll be right here waiting with the biggest hug and a million apologies.
+        </p>
+        <p class="letter-signoff">
+          Always yours,<br />
+          <span>Your Yash / Ash ♡</span>
+        </p>
+      </div>
+
+      <div class="letter-actions">
+        <button class="btn-back" id="stepBackBtn" type="button">
+          ← Step Back
+        </button>
+        <button class="btn-next-heart" id="goSecondFromModalBtn" type="button">
+          Open 2nd Letter ✨
+        </button>
+      </div>
+    </article>
+  </div>
+
+  <!-- Smooth transition curtain when entering the black 3D heart page -->
+  <div class="portal-curtain" id="portalCurtain" aria-hidden="true">
+    <span class="curtain-heart">♡</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

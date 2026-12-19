@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="heart.css" />
+</head>
+<body>
+  <canvas id="heartCanvas" aria-label="Glowing baby pink Love You phrases in different languages falling and forming a slowly rotating 3D heart"></canvas>
+
+  <!-- Minimal floating controls -->
+  <a class="hud-btn hud-back" href="index.html" id="backHomeBtn" aria-label="Go back to the character letter page">
+    ← Back
+  </a>
+
+  <div class="hud-status" id="hudStatus" aria-live="polite">
+    <span class="status-dot"></span>
+    <span id="statusText">Collecting letters...</span>
+  </div>
+
+  <button class="hud-btn hud-replay" id="replayBtn" type="button" aria-label="Replay the falling letters forming the 3D heart">
+    ↻ Replay
+  </button>
+
+  <!-- Whispery glowing message fades in once heart forms -->
+  <footer class="heart-caption" id="heartCaption">
+    <p class="caption-main">Sorry, with all my heart ♡</p>
+    <p class="caption-sub">Drag anywhere to rotate gently</p>
+  </footer>
+
+  <!-- Fade-in entry veil -->
+  <div class="entry-veil" id="entryVeil" aria-hidden="true"></div>
+
+  <script src="heart.js"></script>
+</body>
+</html>
